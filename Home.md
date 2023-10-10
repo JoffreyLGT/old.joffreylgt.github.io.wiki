@@ -1,25 +1,11 @@
-## 🎯 Objectives
+## 👋🏻 Welcome
 
-Setup my personal website to:
-1. Introduce myself
-2. Share information regarding my projects
-3. Share my thoughts in articles
+Hello there, welcome to this wiki containing my notes regarding the development of my personal website. 
 
-## 🏆 Success criteria
-1. Website is online with:
-	1. Automatic deployment
-	2. At least 4 projects sheets
-	3. At least 2 articles
-2. 4 pages :
-	1. Home
-	2. Projects
-	3. Blog
-	4. About me
+## What's going on here?
 
-## 📒 Other notes
-- [[Collections]]
+I am building my personal website [joffreylagut.github.io](https://joffreylagut.github.io) with a *public source* approach, which means I build this project showing the source to anybody who is interested. In addition to the code, I thought it would be a good idea to share my notes as well so everybody can understand my way of working.
 
-## 📝 Changelog
+## Is this even useful?
 
-- 2023-10-10 - Remove file front matter.
-- 2023-10-10 - Page creation
+It's for sure useful to me. Probably not for you. But who knows? Maybe you will end up reading some of my notes and find some useful information.
