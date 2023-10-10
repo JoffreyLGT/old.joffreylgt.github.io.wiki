@@ -19,7 +19,7 @@ Setup my personal website to:
 	4. About me
 
 ## 📒 Other notes
-- [[JLW - Collections]]
+- [[JLW Collections]]
 
 ## 📝 Changelog
 ### 2023-10-10
