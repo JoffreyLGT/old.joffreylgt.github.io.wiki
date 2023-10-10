@@ -1,5 +1,6 @@
-2023-10-10 18:49 #project #active
-
+---
+published: 2023-10-10 19:04
+---
 ## 🎯 Objectives
 
 Setup my personal website to:
@@ -19,8 +20,8 @@ Setup my personal website to:
 	4. About me
 
 ## 📒 Other notes
-- [[JLW Collections]]
+- [[Collections]]
 
 ## 📝 Changelog
-### 2023-10-10
-- Creation of this project's sheet.
+
+2023-10-10 - Page creation
