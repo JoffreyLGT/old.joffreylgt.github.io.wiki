@@ -1,6 +1,3 @@
----
-published: 2023-10-10 19:04
----
 ## 🎯 Objectives
 
 Setup my personal website to:
@@ -24,4 +21,5 @@ Setup my personal website to:
 
 ## 📝 Changelog
 
-2023-10-10 - Page creation
+- 2023-10-10 - Remove file front matter.
+- 2023-10-10 - Page creation

@@ -1,6 +1,3 @@
----
-published: 2023-10-10 19:04
----
 ## UML representation
 
 ```mermaid
@@ -40,4 +37,5 @@ They are defined in `src/content/config.ts`.
 
 ## 📝 Changelog
 
-2023-10-10 - Page creation
+- 2023-10-10 - Remove file front matter.
+- 2023-10-10 - Page creation
