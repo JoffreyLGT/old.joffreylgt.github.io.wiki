@@ -1,0 +1,1 @@
+- [ ] Create a script to auto-commit and push the modification done on the wiki. ⏫ 
