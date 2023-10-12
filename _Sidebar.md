@@ -4,6 +4,9 @@
 - [[Objectives and success criteria]]
 - [[TODO list]]
 
+## Design
+
+- [[Project view]]
 ## Implementation
 
 - [[Collections]]
