@@ -5,7 +5,7 @@ Long articles allow for more content to be shown. However, they can't be display
 ### Horizontal layouts
 #### Horizontal layout with square picture
 Good overall, should test with a smaller image size if I want to try this design again.
-![[Blog-posts-long-square.png]]
+![](./resources/Blog-posts-long-square.png)
 BlogPreview.astro
 ```typescript
 ---
@@ -90,7 +90,7 @@ const { data, slug } = Astro.props.post
 
 #### Horizontal layout with rectangle picture
 I like the balance it provides in the page.
-![[Blog-post-long-rectangle.png]]
+![Blog-post-long-rectangle.png](./resources/Blog-post-long-rectangle.png)
 BlogPreview.astro
 ```typescript
 ---
@@ -255,7 +255,7 @@ const posts = posts_current_lang
 
 #### Vertical layout floating
 
-![[Blog-posts-vertical-floating.png]]
+![Blog-posts-vertical-floating.png](./resources/Blog-posts-vertical-floating.png)
 ```typescript
 ---
 import {
@@ -339,7 +339,7 @@ const { data, slug } = Astro.props.post
 ```
 
 #### Vertical layout cards
-![[Blog-posts-vertical-cards.png]]
+![Blog-posts-vertical-cards.png](./resources/Blog-posts-vertical-cards.png)
 
 ```typescript
 ---
