@@ -7,6 +7,7 @@
 ## Design
 
 - [[Project view]]
+- [[Blog design]]
 ## Implementation
 
 - [[Collections]]
